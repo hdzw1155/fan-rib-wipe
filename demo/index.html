@@ -18,10 +18,11 @@
           <span class="brand-tag">v0.1.0 · MIT</span>
         </a>
         <nav class="topnav" aria-label="Primary navigation">
-          <a href="#playground">Playground</a>
-          <a href="#scroll-deck">Scroll Deck</a>
-          <a href="#math">Math</a>
-          <a href="https://wearears.com" target="_blank" rel="noreferrer">Origin: WearEars ↗</a>
+          <a href="#playground" data-i18n="navPlayground">Playground</a>
+          <a href="#scroll-deck" data-i18n="navDeck">Scroll Deck</a>
+          <a href="#math" data-i18n="navMath">Math</a>
+          <a href="https://wearears.com" target="_blank" rel="noreferrer" data-i18n="navOrigin">Origin: WearEars ↗</a>
+          <button type="button" id="lang-toggle-btn" class="ghost-btn lang-btn">中文</button>
           <a
             href="https://github.com/hdzw1155/fan-rib-wipe"
             target="_blank"
@@ -38,16 +39,16 @@
       <section class="hero-header">
         <div class="shell hero-grid">
           <div>
-            <p class="eyebrow">CORNER-HINGED ROTATIONAL WIPE · ORIGIN: WEAREARS</p>
-            <h1>A rigid pivot sweep across any corner.</h1>
+            <p class="eyebrow" data-i18n="heroEyebrow">CORNER-HINGED ROTATIONAL WIPE · ORIGIN: WEAREARS</p>
+            <h1 data-i18n="heroTitle">A rigid pivot sweep across any corner.</h1>
           </div>
           <div class="hero-meta">
-            <p class="hero-lead">
+            <p class="hero-lead" data-i18n="heroLead">
               A novel visual implementation of corner-pivoted rotational masking—built in zero-dependency TypeScript &amp; CSS with perimeter-normalized speed across desktop and mobile viewports.
             </p>
             <div class="install-pill">
               <code>npm install fan-rib-wipe</code>
-              <button type="button" id="copy-install-btn" class="ghost-btn">Copy</button>
+              <button type="button" id="copy-install-btn" class="ghost-btn" data-i18n="copyBtn">Copy</button>
             </div>
           </div>
         </div>
@@ -58,14 +59,14 @@
           <div class="stage-column">
             <div class="stage-toolbar">
               <div class="ratio-group" role="group" aria-label="Viewport aspect ratio presets">
-                <button type="button" class="ratio-btn is-selected" data-ratio="16/9">16:9 Desktop</button>
-                <button type="button" class="ratio-btn" data-ratio="21/9">21:9 Ultrawide</button>
-                <button type="button" class="ratio-btn" data-ratio="9/16">9:16 Mobile</button>
-                <button type="button" class="ratio-btn" data-ratio="1/1">1:1 Square</button>
+                <button type="button" class="ratio-btn is-selected" data-ratio="16/9" data-i18n="ratio169">16:9 Desktop</button>
+                <button type="button" class="ratio-btn" data-ratio="21/9" data-i18n="ratio219">21:9 Ultrawide</button>
+                <button type="button" class="ratio-btn" data-ratio="9/16" data-i18n="ratio916">9:16 Mobile</button>
+                <button type="button" class="ratio-btn" data-ratio="1/1" data-i18n="ratio11">1:1 Square</button>
               </div>
               <label class="xray-toggle">
                 <input type="checkbox" id="xray-toggle" checked />
-                <span>Math X-Ray Overlay</span>
+                <span data-i18n="xrayLabel">Math X-Ray Overlay</span>
               </label>
             </div>
 
@@ -73,26 +74,26 @@
               <div id="wipe-stage" class="wipe-stage" data-ratio="16/9">
                 <div id="layer-from" class="demo-surface surface-paper">
                   <div class="surface-inner">
-                    <span class="surface-badge">BASE LAYER · SURFACE A</span>
-                    <h2>WearEars Spatial Architecture</h2>
-                    <p>Corner hinge keeps two viewport edges static while a single rigid fan rib sweeps the next view into frame.</p>
+                    <span class="surface-badge" data-i18n="baseBadge">BASE LAYER · SURFACE A</span>
+                    <h2 data-i18n="baseTitle">WearEars Spatial Architecture</h2>
+                    <p data-i18n="baseDesc">Corner hinge keeps two viewport edges static while a single rigid fan rib sweeps the next view into frame.</p>
                     <div class="surface-metrics">
-                      <div><span>PIVOT</span><strong>Fixed Vertex</strong></div>
-                      <div><span>QUADRANT</span><strong>0° → 90°</strong></div>
-                      <div><span>RUNTIME</span><strong>0 Deps</strong></div>
+                      <div><span data-i18n="m1k">PIVOT</span><strong data-i18n="m1v">Fixed Vertex</strong></div>
+                      <div><span data-i18n="m2k">QUADRANT</span><strong>0° → 90°</strong></div>
+                      <div><span data-i18n="m3k">RUNTIME</span><strong data-i18n="m3v">0 Deps</strong></div>
                     </div>
                   </div>
                 </div>
 
                 <div id="layer-to" class="demo-surface surface-ink">
                   <div class="surface-inner">
-                    <span class="surface-badge accent">REVEALED LAYER · SURFACE B</span>
-                    <h2>Zero Bleed.<br />Perimeter Locked.</h2>
-                    <p>Clip polygon switches seamlessly from triangle to quad at 45° inside one requestAnimationFrame tick.</p>
+                    <span class="surface-badge accent" data-i18n="toBadge">REVEALED LAYER · SURFACE B</span>
+                    <h2 data-i18n="toTitle" data-i18n-html="true">Zero Bleed.<br />Perimeter Locked.</h2>
+                    <p data-i18n="toDesc">Clip polygon switches seamlessly from triangle to quad at 45° inside one requestAnimationFrame tick.</p>
                     <div class="surface-metrics">
-                      <div><span>OVERSCAN</span><strong>-4° → +95°</strong></div>
-                      <div><span>SEAM ERROR</span><strong>&lt; 0.5 px</strong></div>
-                      <div><span>LICENSE</span><strong>MIT</strong></div>
+                      <div><span data-i18n="m4k">OVERSCAN</span><strong>-4° → +95°</strong></div>
+                      <div><span data-i18n="m5k">SEAM ERROR</span><strong>&lt; 0.5 px</strong></div>
+                      <div><span data-i18n="m6k">LICENSE</span><strong>MIT</strong></div>
                     </div>
                   </div>
                 </div>
@@ -105,7 +106,7 @@
           <aside class="control-dock" aria-label="Wipe interactive controls">
             <div class="control-block">
               <div class="control-head">
-                <span class="control-label">1. Pivot Corner</span>
+                <span class="control-label" data-i18n="ctrlCorner">1. Pivot Corner</span>
                 <span id="corner-readout" class="mono-badge">top-left</span>
               </div>
               <div class="corner-pad">
@@ -118,36 +119,36 @@
 
             <div class="control-block">
               <div class="control-head">
-                <span class="control-label">2. Sweep Direction &amp; Easing</span>
+                <span class="control-label" data-i18n="ctrlDir">2. Sweep Direction &amp; Easing</span>
               </div>
               <div class="dual-toggle">
-                <button type="button" class="dir-btn is-selected" data-dir="cw">Clockwise ↻</button>
-                <button type="button" class="dir-btn" data-dir="ccw">Counter-CW ↺</button>
+                <button type="button" class="dir-btn is-selected" data-dir="cw" data-i18n="dirCw">Clockwise ↻</button>
+                <button type="button" class="dir-btn" data-dir="ccw" data-i18n="dirCcw">Counter-CW ↺</button>
               </div>
               <select id="easing-select" class="select-input" aria-label="Easing curve">
-                <option value="cosine" selected>Cosine Ease (Default)</option>
-                <option value="cubic-in-out">Cubic In-Out</option>
-                <option value="linear">Linear Perimeter</option>
+                <option value="cosine" selected data-i18n="easeCosine">Cosine Ease (Default)</option>
+                <option value="cubic-in-out" data-i18n="easeCubic">Cubic In-Out</option>
+                <option value="linear" data-i18n="easeLinear">Linear Perimeter</option>
               </select>
             </div>
 
             <div class="control-block">
               <div class="control-head">
-                <span class="control-label">3. Blade Material</span>
+                <span class="control-label" data-i18n="ctrlBlade">3. Blade Material</span>
               </div>
               <select id="blade-select" class="select-input" aria-label="Blade material preset">
-                <option value="lacquer-ebony">Lacquer Ebony (Gold Inlay)</option>
-                <option value="lacquer-ivory">Lacquer Ivory (Warm Paper)</option>
-                <option value="lacquer-cobalt" selected>Lacquer Cobalt (Architectural)</option>
-                <option value="bad-apple">Bad Apple (Pure Silhouette)</option>
-                <option value="architectural-line">Architectural Rule (3px)</option>
-                <option value="none">None (Pure Clip Only)</option>
+                <option value="lacquer-ebony" data-i18n="bladeEbony">Lacquer Ebony (Gold Inlay)</option>
+                <option value="lacquer-ivory" data-i18n="bladeIvory">Lacquer Ivory (Warm Paper)</option>
+                <option value="lacquer-cobalt" selected data-i18n="bladeCobalt">Lacquer Cobalt (Architectural)</option>
+                <option value="bad-apple" data-i18n="bladeBadApple">Bad Apple (Pure Silhouette)</option>
+                <option value="architectural-line" data-i18n="bladeLine">Architectural Rule (3px)</option>
+                <option value="none" data-i18n="bladeNone">None (Pure Clip Only)</option>
               </select>
             </div>
 
             <div class="control-block">
               <div class="control-head">
-                <span class="control-label">4. Manual Scrub &amp; Playback</span>
+                <span class="control-label" data-i18n="ctrlScrub">4. Manual Scrub &amp; Playback</span>
                 <span id="progress-readout" class="mono-badge">42%</span>
               </div>
               <input
@@ -160,22 +161,22 @@
                 aria-label="Wipe progress percentage"
               />
               <div class="action-row">
-                <button type="button" id="play-btn" class="primary-btn">Play →</button>
-                <button type="button" id="reverse-btn" class="ghost-btn">← Reverse</button>
-                <button type="button" id="cycle-btn" class="ghost-btn">Cycle 4×</button>
+                <button type="button" id="play-btn" class="primary-btn" data-i18n="playBtn">Play →</button>
+                <button type="button" id="reverse-btn" class="ghost-btn" data-i18n="reverseBtn">← Reverse</button>
+                <button type="button" id="cycle-btn" class="ghost-btn" data-i18n="cycleBtn">Cycle 4×</button>
               </div>
             </div>
 
             <div class="control-block telemetry-block">
               <div class="control-head">
-                <span class="control-label">Live Geometry Telemetry</span>
+                <span class="control-label" data-i18n="ctrlTelemetry">Live Geometry Telemetry</span>
                 <span id="phase-badge" class="phase-badge">triangle</span>
               </div>
               <dl class="telemetry-grid">
-                <div><dt>θ Angle</dt><dd id="tel-theta">38.4°</dd></div>
-                <div><dt>Radius r</dt><dd id="tel-radius">1640px</dd></div>
-                <div><dt>Start Edge</dt><dd id="tel-edge">horizontal</dd></div>
-                <div><dt>Opacity</dt><dd id="tel-opacity">1.000</dd></div>
+                <div><dt data-i18n="telThetaLabel">θ Angle</dt><dd id="tel-theta">38.4°</dd></div>
+                <div><dt data-i18n="telRadiusLabel">Radius r</dt><dd id="tel-radius">1640px</dd></div>
+                <div><dt data-i18n="telEdgeLabel">Start Edge</dt><dd id="tel-edge">horizontal</dd></div>
+                <div><dt data-i18n="telOpacityLabel">Opacity</dt><dd id="tel-opacity">1.000</dd></div>
               </dl>
               <pre id="tel-clip" class="clip-code"></pre>
             </div>
@@ -186,8 +187,8 @@
       <section id="scroll-deck" class="deck-intro-bar">
         <div class="shell deck-intro-inner">
           <div>
-            <p class="eyebrow">SCROLL-DRIVEN DECK MODE (`FanRibDeck`)</p>
-            <h2>Scroll down to rotate through all 4 corners in sequence.</h2>
+            <p class="eyebrow" data-i18n="deckEyebrow">SCROLL-DRIVEN DECK MODE (FanRibDeck)</p>
+            <h2 data-i18n="deckTitle">Scroll down to rotate through all 4 corners in sequence.</h2>
           </div>
           <div id="deck-live-pill" class="deck-live-pill">Slide 01 · Waiting for wipe</div>
         </div>
@@ -198,9 +199,9 @@
           <article data-frw-slide class="demo-slide slide-paper">
             <div data-frw-inner class="demo-slide-inner">
               <div class="shell slide-content">
-                <span class="slide-num">01 / 04 · SCROLL DOWN ↓</span>
-                <h3>Pinned at Top-Left.<br />Starts cleanly along the edge.</h3>
-                <p>Keep scrolling gently—the sticky runway drives a top-left clockwise sweep into Slide 02.</p>
+                <span class="slide-num" data-i18n="s1Num">01 / 04 · SCROLL DOWN ↓</span>
+                <h3 data-i18n="s1Title" data-i18n-html="true">Pinned at Top-Left.<br />Starts cleanly along the edge.</h3>
+                <p data-i18n="s1Desc">Keep scrolling gently—the sticky runway drives a top-left clockwise sweep into Slide 02.</p>
               </div>
             </div>
           </article>
@@ -208,9 +209,9 @@
           <article data-frw-slide class="demo-slide slide-ink">
             <div data-frw-inner class="demo-slide-inner">
               <div class="shell slide-content">
-                <span class="slide-num">02 / 04 · CORNER 01 → TOP-LEFT CW</span>
-                <h3>Lacquer Ebony<br />meets dark contrast.</h3>
-                <p>Next transition hinges from Top-Right counter-clockwise, keeping the rib flush against the incoming surface.</p>
+                <span class="slide-num" data-i18n="s2Num">02 / 04 · CORNER 01 → TOP-LEFT CW</span>
+                <h3 data-i18n="s2Title" data-i18n-html="true">Lacquer Ebony<br />meets dark contrast.</h3>
+                <p data-i18n="s2Desc">Next transition hinges from Top-Right counter-clockwise, keeping the rib flush against the incoming surface.</p>
               </div>
             </div>
           </article>
@@ -218,9 +219,9 @@
           <article data-frw-slide class="demo-slide slide-cobalt">
             <div data-frw-inner class="demo-slide-inner">
               <div class="shell slide-content">
-                <span class="slide-num">03 / 04 · CORNER 02 → TOP-RIGHT CCW</span>
-                <h3>Perimeter speed<br />stays even on any screen.</h3>
-                <p>Whether viewed on a 21:9 monitor or a tall phone, arc-length mapping prevents the sweep from racing or stalling.</p>
+                <span class="slide-num" data-i18n="s3Num">03 / 04 · CORNER 02 → TOP-RIGHT CCW</span>
+                <h3 data-i18n="s3Title" data-i18n-html="true">Perimeter speed<br />stays even on any screen.</h3>
+                <p data-i18n="s3Desc">Whether viewed on a 21:9 monitor or a tall phone, arc-length mapping prevents the sweep from racing or stalling.</p>
               </div>
             </div>
           </article>
@@ -228,12 +229,12 @@
           <article data-frw-slide class="demo-slide slide-sunk">
             <div data-frw-inner class="demo-slide-inner">
               <div class="shell slide-content">
-                <span class="slide-num">04 / 04 · CORNER 03 → BOTTOM-RIGHT CW</span>
-                <h3>Four corners.<br />One consistent identity.</h3>
-                <p>Developed for WearEars, packaged with MIT license for anyone to adopt or customize.</p>
+                <span class="slide-num" data-i18n="s4Num">04 / 04 · CORNER 03 → BOTTOM-RIGHT CW</span>
+                <h3 data-i18n="s4Title" data-i18n-html="true">Four corners.<br />One consistent identity.</h3>
+                <p data-i18n="s4Desc">Developed for WearEars, packaged with MIT license for anyone to adopt or customize.</p>
                 <div class="slide-links">
-                  <a href="https://wearears.com" target="_blank" rel="noreferrer" class="primary-btn">Visit WearEars ↗</a>
-                  <a href="https://github.com/hdzw1155/fan-rib-wipe" target="_blank" rel="noreferrer" class="ghost-btn">View on GitHub ↗</a>
+                  <a href="https://wearears.com" target="_blank" rel="noreferrer" class="primary-btn" data-i18n="visitWearEars">Visit WearEars ↗</a>
+                  <a href="https://github.com/hdzw1155/fan-rib-wipe" target="_blank" rel="noreferrer" class="ghost-btn" data-i18n="viewGitHub">View on GitHub ↗</a>
                 </div>
               </div>
             </div>
@@ -247,35 +248,35 @@
       <section id="math" class="math-section">
         <div class="shell">
           <div class="section-head">
-            <p class="eyebrow">ARCHITECTURE &amp; DERIVATION</p>
-            <h2>Five engineering problems solved in 4KB.</h2>
+            <p class="eyebrow" data-i18n="mathEyebrow">ARCHITECTURE &amp; DERIVATION</p>
+            <h2 data-i18n="mathTitle">Five engineering problems solved in 4KB.</h2>
           </div>
 
           <div class="math-grid">
             <article class="math-card">
               <span class="math-idx">01</span>
-              <h3>Why Corner Anchor?</h3>
-              <p>Two adjacent viewport borders act as natural 0° and 90° walls, locking the transition cleanly to a single quadrant with zero four-edge bleed.</p>
+              <h3 data-i18n="math1T">Why Corner Anchor?</h3>
+              <p data-i18n="math1D" data-i18n-html="true">Two adjacent viewport borders act as natural 0° and 90° walls, locking the transition cleanly to a single quadrant with zero four-edge bleed.</p>
             </article>
             <article class="math-card">
               <span class="math-idx">02</span>
-              <h3>Radius Coverage</h3>
-              <p>Fixed at <code>max(vw, vh) × 1.65 + 240px</code>—strictly greater than diagonal <code>√(vw² + vh²)</code> across ultrawide 21:9 and mobile viewports.</p>
+              <h3 data-i18n="math2T">Radius Coverage</h3>
+              <p data-i18n="math2D" data-i18n-html="true">Fixed at <code>max(vw, vh) × 1.65 + 240px</code>—strictly greater than diagonal <code>√(vw² + vh²)</code> across ultrawide 21:9 and mobile viewports.</p>
             </article>
             <article class="math-card">
               <span class="math-idx">03</span>
-              <h3>45° Polygon Handoff</h3>
-              <p>Switches cleanly from 3-vertex triangle (<code>θ ≤ 45°</code>) to 4-vertex quad (<code>θ &gt; 45°</code>) to avoid <code>tan(θ)</code> divergence near 90°.</p>
+              <h3 data-i18n="math3T">45° Polygon Handoff</h3>
+              <p data-i18n="math3D" data-i18n-html="true">Switches cleanly from 3-vertex triangle (<code>θ ≤ 45°</code>) to 4-vertex quad (<code>θ &gt; 45°</code>) to avoid <code>tan(θ)</code> divergence near 90°.</p>
             </article>
             <article class="math-card">
               <span class="math-idx">04</span>
-              <h3>Perimeter Velocity</h3>
-              <p>Maps progress along perimeter <code>vw + vh</code> via <code>atan2</code> so edge intersection speed stays constant regardless of aspect ratio.</p>
+              <h3 data-i18n="math4T">Perimeter Velocity</h3>
+              <p data-i18n="math4D" data-i18n-html="true">Maps progress along perimeter <code>vw + vh</code> via <code>atan2</code> so edge intersection speed stays constant regardless of aspect ratio.</p>
             </article>
             <article class="math-card">
               <span class="math-idx">05</span>
-              <h3>Zero Gap &amp; Overscan</h3>
-              <p>Clip polygon and blade transform compute from one <code>thetaDeg</code> sample per frame with <code>-4°..95°</code> fade buffers and <code>overflow: clip</code>.</p>
+              <h3 data-i18n="math5T">Zero Gap &amp; Overscan</h3>
+              <p data-i18n="math5D" data-i18n-html="true">Clip polygon and blade transform compute from one <code>thetaDeg</code> sample per frame with <code>-4°..95°</code> fade buffers and <code>overflow: clip</code>.</p>
             </article>
           </div>
         </div>

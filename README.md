@@ -1,5 +1,7 @@
 # Fan-Rib Wipe
 
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
 **Corner-Hinged Rotational Wipe — A Novel Visual Implementation**
 
 *A scroll-driven, corner-pivoted page transition.*
