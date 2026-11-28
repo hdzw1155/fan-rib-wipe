@@ -1,5 +1,6 @@
 # Fan-Rib Wipe
 
+[![CI](https://github.com/hdzw1155/fan-rib-wipe/actions/workflows/ci.yml/badge.svg)](https://github.com/hdzw1155/fan-rib-wipe/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24632448.svg)](https://doi.org/10.5281/zenodo.24632448)
 
 [English](./README.md) | [简体中文](./README.zh-CN.md)
@@ -48,7 +49,11 @@
 ## 安装
 
 ```bash
+# 发布至 npm 后：
 npm install fan-rib-wipe
+
+# 也可现在直接从 GitHub 仓库安装：
+npm install github:hdzw1155/fan-rib-wipe
 ```
 
 在项目入口引入一次基础样式：
@@ -174,6 +179,18 @@ https://github.com/hdzw1155/fan-rib-wipe
   license = {MIT}
 }
 ```
+
+---
+
+## 浏览器兼容性说明
+
+`Fan-Rib Wipe` 仅使用浏览器原生标准特性（`clip-path: polygon(...)`、`overflow: clip`、`ResizeObserver`、`position: sticky` 与 `prefers-reduced-motion`）：
+
+| 浏览器内核 | 最低要求版本 | 当前验证状态 |
+| --- | --- | --- |
+| Chromium（Chrome / Edge / Android Chrome） | 90+ | 已通过无头 Chromium 双尺寸实测（`1440×900` 与 `390×844`） |
+| Firefox | 81+ | 原生 CSS 特性理论兼容（欢迎真机补充反馈） |
+| WebKit（Safari / iOS Safari） | 16+ | 原生 CSS 特性理论兼容（Safari 16 起完整支持 `overflow: clip`） |
 
 ---
 

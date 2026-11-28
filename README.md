@@ -1,5 +1,6 @@
 # Fan-Rib Wipe
 
+[![CI](https://github.com/hdzw1155/fan-rib-wipe/actions/workflows/ci.yml/badge.svg)](https://github.com/hdzw1155/fan-rib-wipe/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24632448.svg)](https://doi.org/10.5281/zenodo.24632448)
 
 [English](./README.md) | [简体中文](./README.zh-CN.md)
@@ -46,7 +47,11 @@ Designed for lightweight integration, zero runtime dependencies, customizable pi
 ## Installation
 
 ```bash
+# Once published to npm:
 npm install fan-rib-wipe
+
+# Or install directly from GitHub today:
+npm install github:hdzw1155/fan-rib-wipe
 ```
 
 Import styles once in your entry file:
@@ -207,6 +212,18 @@ https://github.com/hdzw1155/fan-rib-wipe
   license = {MIT}
 }
 ```
+
+---
+
+## Browser Support & Testing
+
+`Fan-Rib Wipe` relies purely on standard Web platform primitives (`clip-path: polygon(...)`, `overflow: clip`, `ResizeObserver`, `position: sticky`, and `prefers-reduced-motion`):
+
+| Browser Engine | Required Version | Verification Status |
+| --- | --- | --- |
+| Chromium (Chrome / Edge / Android Chrome) | 90+ | Verified via headless Chromium (`1440×900` & `390×844`) |
+| Firefox | 81+ | Baseline CSS primitive support (community device verification welcome) |
+| WebKit (Safari / iOS Safari) | 16+ | Baseline CSS primitive support (`overflow: clip` added in Safari 16) |
 
 ---
 
