@@ -1,6 +1,6 @@
 {
   "name": "fan-rib-wipe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Corner-Hinged Rotational Wipe — A lightweight, scroll-driven & manual corner-pivoted page transition component originating from WearEars.",
   "type": "module",
   "main": "./dist/fan-rib-wipe.js",
