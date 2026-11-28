@@ -181,6 +181,32 @@ Read the full derivation and engineering notes in [docs/MATH_AND_DESIGN.md](./do
 
 ---
 
+## How to cite
+
+If you use **Fan-Rib Wipe** in a website, app, demo, or write-up, credit or cite it via:
+
+**Web / Project Attribution**
+
+```text
+This transition is powered by Fan-Rib Wipe (Origin: WearEars)
+https://github.com/hdzw1155/fan-rib-wipe
+```
+
+**BibTeX** (also available from GitHub's **Cite this repository** button via [`CITATION.cff`](./CITATION.cff))
+
+```bibtex
+@software{WearEars_FanRibWipe_2026,
+  author  = {{WearEars Contributors}},
+  title   = {{Fan-Rib Wipe: Corner-Hinged Rotational Wipe}},
+  version = {0.1.0},
+  year    = {2026},
+  url     = {https://github.com/hdzw1155/fan-rib-wipe},
+  license = {MIT}
+}
+```
+
+---
+
 ## Development
 
 ```bash

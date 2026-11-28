@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Fan-Rib Wipe or reference its Corner-Hinged Rotational Wipe implementation, please cite it using the metadata below."
+title: "Fan-Rib Wipe: Corner-Hinged Rotational Wipe"
+type: software
+version: "0.1.0"
+date-released: "2026-11-29"
+license: MIT
+url: "https://fan-rib-wipe.pages.dev"
+repository-code: "https://github.com/hdzw1155/fan-rib-wipe"
+abstract: "A zero-dependency, corner-pivoted rotational masking page transition component originating from WearEars, featuring perimeter arc-length speed normalization across aspect ratios and 45-degree triangle-to-quad clipping."
+authors:
+  - name: "WearEars Contributors"
+    website: "https://wearears.com"
+keywords:
+  - fan-rib-wipe
+  - corner-hinged-rotational-wipe
+  - page-transition
+  - rotational-wipe
+  - scroll-driven-animation
+  - wearears

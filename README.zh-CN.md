@@ -148,6 +148,32 @@ wipe.setBladePalette({
 
 完整数学公式与五项工程推导详见：[docs/MATH_AND_DESIGN.md](./docs/MATH_AND_DESIGN.md) 与社区发布稿 [docs/COMMUNITY_LAUNCH.md](./docs/COMMUNITY_LAUNCH.md)。
 
+## 如何引用（How to cite）
+
+如果你在网站、项目、演示或技术文章中使用了 **Fan-Rib Wipe**，欢迎按下面任意一种方式署名或引用：
+
+**项目/页面署名**
+
+```text
+This transition is powered by Fan-Rib Wipe (Origin: WearEars)
+https://github.com/hdzw1155/fan-rib-wipe
+```
+
+**BibTeX 引用**（亦可直接点击 GitHub 仓库右侧 **Cite this repository** 一键生成 APA/BibTeX，元数据见 [`CITATION.cff`](./CITATION.cff)）
+
+```bibtex
+@software{WearEars_FanRibWipe_2026,
+  author  = {{WearEars Contributors}},
+  title   = {{Fan-Rib Wipe: Corner-Hinged Rotational Wipe}},
+  version = {0.1.0},
+  year    = {2026},
+  url     = {https://github.com/hdzw1155/fan-rib-wipe},
+  license = {MIT}
+}
+```
+
+---
+
 ## 本地开发与测试
 
 ```bash
