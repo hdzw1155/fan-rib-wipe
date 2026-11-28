@@ -1,5 +1,7 @@
 # Fan-Rib Wipe
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24632448.svg)](https://doi.org/10.5281/zenodo.24632448)
+
 [English](./README.md) | [简体中文](./README.zh-CN.md)
 
 **Corner-Hinged Rotational Wipe — A Novel Visual Implementation**
@@ -198,9 +200,10 @@ https://github.com/hdzw1155/fan-rib-wipe
 @software{WearEars_FanRibWipe_2026,
   author  = {{WearEars Contributors}},
   title   = {{Fan-Rib Wipe: Corner-Hinged Rotational Wipe}},
-  version = {0.1.0},
+  version = {0.1.2},
   year    = {2026},
-  url     = {https://github.com/hdzw1155/fan-rib-wipe},
+  doi     = {10.5281/zenodo.24632448},
+  url     = {https://doi.org/10.5281/zenodo.24632448},
   license = {MIT}
 }
 ```

@@ -7,6 +7,14 @@ date-released: "2026-11-29"
 license: MIT
 url: "https://fan-rib-wipe.pages.dev"
 repository-code: "https://github.com/hdzw1155/fan-rib-wipe"
+doi: "10.5281/zenodo.24632448"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24632448"
+    description: "Concept DOI representing all versions of Fan-Rib Wipe"
+  - type: doi
+    value: "10.5281/zenodo.24632449"
+    description: "Version v0.1.2 archive snapshot"
 abstract: "A zero-dependency, corner-pivoted rotational masking page transition component originating from WearEars, featuring perimeter arc-length speed normalization across aspect ratios and 45-degree triangle-to-quad clipping."
 authors:
   - name: "WearEars Contributors"
