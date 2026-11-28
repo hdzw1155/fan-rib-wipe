@@ -1,0 +1,77 @@
+{
+  "name": "fan-rib-wipe",
+  "version": "0.1.0",
+  "description": "Corner-Hinged Rotational Wipe — A lightweight, scroll-driven & manual corner-pivoted page transition component originating from WearEars.",
+  "type": "module",
+  "main": "./dist/fan-rib-wipe.js",
+  "module": "./dist/fan-rib-wipe.js",
+  "types": "./dist/index.d.ts",
+  "style": "./dist/style.css",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/fan-rib-wipe.js",
+      "default": "./dist/fan-rib-wipe.js"
+    },
+    "./style.css": "./dist/style.css",
+    "./react": {
+      "types": "./dist/adapters/react.d.ts",
+      "import": "./dist/react.js"
+    },
+    "./vue": {
+      "types": "./dist/adapters/vue.d.ts",
+      "import": "./dist/vue.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --emitDeclarationOnly && vite build && npm.cmd run build:demo",
+    "build:lib": "tsc --emitDeclarationOnly && vite build",
+    "build:demo": "vite build --config vite.demo.config.ts",
+    "preview": "vite preview --config vite.demo.config.ts",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "fan-rib-wipe",
+    "corner-hinged-rotational-wipe",
+    "page-transition",
+    "rotational-wipe",
+    "scroll-driven",
+    "clip-path",
+    "animation",
+    "wearears"
+  ],
+  "author": "WearEars Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hdzw1155/fan-rib-wipe.git"
+  },
+  "homepage": "https://github.com/hdzw1155/fan-rib-wipe#readme",
+  "bugs": {
+    "url": "https://github.com/hdzw1155/fan-rib-wipe/issues"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "vue": ">=3.3.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.11",
+    "vue": "^3.5.46"
+  }
+}

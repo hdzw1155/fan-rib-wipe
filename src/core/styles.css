@@ -1,0 +1,182 @@
+.frw-container {
+  position: relative;
+  overflow: clip;
+}
+
+.frw-layer-base {
+  position: relative;
+  z-index: 1;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.frw-layer-incoming {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  will-change: clip-path;
+}
+
+.frw-sweeper {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  z-index: 30;
+  pointer-events: none;
+  opacity: 0;
+  transform-origin: 0 0;
+  will-change: transform, opacity;
+  filter: var(--frw-blade-shadow, drop-shadow(0 8px 20px rgba(20, 20, 19, 0.14)));
+}
+
+.frw-blade-inner {
+  position: absolute;
+  left: -24px;
+  top: -19px;
+  transform-origin: 24px 19px;
+  pointer-events: none;
+}
+
+.frw-rib-svg {
+  display: block;
+  width: 3024px;
+  height: 38px;
+}
+
+.frw-blade-img {
+  display: block;
+  width: auto;
+  max-width: none;
+  pointer-events: none;
+}
+
+.frw-arch-line {
+  position: relative;
+  width: 3024px;
+  height: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.frw-arch-line::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: var(--frw-rib-core, #141413);
+  box-shadow: 0 0 0 1px var(--frw-rib-rim, rgba(255, 255, 255, 0.45));
+}
+
+.frw-arch-rivet {
+  position: absolute;
+  left: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--frw-rivet-color, #233b70);
+  border: 1.5px solid var(--frw-rib-hi, #ffffff);
+}
+
+/* Scroll Deck Mode */
+.frw-deck {
+  position: relative;
+}
+
+.frw-deck-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: clip;
+  z-index: 2;
+}
+
+.frw-deck-spacer {
+  position: relative;
+  width: 100%;
+  pointer-events: none;
+  height: 0;
+}
+
+.frw-deck-slide {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  will-change: clip-path;
+}
+
+.frw-deck-slide-inner {
+  width: 100%;
+  min-height: 100%;
+  transform: translate3d(0, var(--frw-pan-y, 0px), 0) scale(var(--frw-under-scale, 1));
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.frw-deck-rail {
+  position: fixed;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.frw-deck-rail-dot {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: inherit;
+  opacity: 0.42;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.frw-deck-rail-dot:hover,
+.frw-deck-rail-dot[aria-current='true'] {
+  opacity: 1;
+}
+
+.frw-deck-rail-num {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.frw-deck-rail-tick {
+  display: block;
+  width: 14px;
+  height: 1.5px;
+  background: currentColor;
+  transition: width 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.frw-deck-rail-dot[aria-current='true'] .frw-deck-rail-tick {
+  width: 26px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .frw-deck-stage {
+    position: relative;
+    height: auto;
+    overflow: visible;
+  }
+
+  .frw-deck-slide {
+    position: relative;
+    inset: auto;
+    clip-path: none !important;
+    visibility: visible !important;
+  }
+
+  .frw-sweeper {
+    display: none !important;
+  }
+}
