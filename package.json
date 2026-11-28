@@ -30,7 +30,7 @@
   ],
   "scripts": {
     "dev": "vite",
-    "build": "tsc --emitDeclarationOnly && vite build && npm.cmd run build:demo",
+    "build": "tsc --emitDeclarationOnly && vite build && vite build --config vite.demo.config.ts",
     "build:lib": "tsc --emitDeclarationOnly && vite build",
     "build:demo": "vite build --config vite.demo.config.ts",
     "preview": "vite preview --config vite.demo.config.ts",
